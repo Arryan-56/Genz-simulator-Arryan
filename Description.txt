@@ -1,1 +1,6 @@
 Version control is a system that records changes made to files over time, so you can easily track, manage, and restore different versions of your project and files. It helps multiple people work on the same project without messing up each other’s work, keeps a history of every update it will give you, and allows you to go back to an oldest version if something goes true.
+
+This project aims to simulate daily life decisions of GenZ users.
+It demonstrates basic programming concepts and logic through interactive choices.
+
+s
